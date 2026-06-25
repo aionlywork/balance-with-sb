@@ -1,0 +1,6 @@
+{
+  "name": "Balance with SB",
+  "description": "An interactive, gamified chemistry learning platform helping Class 10 students master chemical equation balancing with a smart interactive balancer, AI tutoring by Professor SB, quests, and board-exam simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
